@@ -7,7 +7,7 @@ import { getAuth } from "https://www.gstatic.com/firebasejs/11.2.0/firebase-auth
 // 📖 자세한 설정 방법은 SETUP.md와 SECURITY.md를 참조하세요
 const firebaseConfig = {
   // 🔑 Firebase Console에서 발급받은 설정값으로 교체 필요
-  apiKey: "YOUR_API_KEY_HERE",                    // 예: "AIzaSyC7K8l9f2h4j6k7m8n9p0q1r2s3t4u5v6w"
+  apiKey: "YOUR_API_KEY_HERE",                    // 예: "AIzaSy... (39자 웹 API 키)"
   authDomain: "YOUR_PROJECT_ID.firebaseapp.com",  // 예: "my-auth-project.firebaseapp.com"
   projectId: "YOUR_PROJECT_ID",                   // 예: "my-auth-project"
   storageBucket: "YOUR_PROJECT_ID.appspot.com",   // 예: "my-auth-project.appspot.com"
